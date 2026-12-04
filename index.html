@@ -7,44 +7,60 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:#fff;color:#0f172a}
+body{background:#fff;color:#0f172a;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;position:sticky;top:0;background:#fff;border-bottom:1px solid #e2e8f0;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 6%;position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid #dbeafe;z-index:10}
 .logo{font-size:22px;font-weight:800}
-.logo span{color:#7c3aed}
-.nav-links{display:flex;gap:28px;font-weight:600;color:#475569}
-.nav-links a:hover{color:#7c3aed}
-.hire{background:#7c3aed;color:#fff!important;padding:10px 18px;border-radius:20px}
-.hero{padding:70px 6%;background:#f8fafc}
-.hero small{color:#7c3aed;font-weight:700;font-size:18px}
-.hero h1{font-size:54px;line-height:1.1;margin:12px 0}
-.hero h1 span{color:#7c3aed}
-.hero p{color:#475569;font-size:17px;margin:6px 0;max-width:700px}
-.badge{display:inline-block;background:#dcfce7;color:#15803d;font-weight:700;padding:8px 16px;border-radius:20px;margin:18px 0;font-size:13px}
-.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
-.btn1{background:#7c3aed;color:#fff;padding:13px 24px;border-radius:25px;font-weight:700}
-.btn2{border:2px solid #0f172a;padding:12px 24px;border-radius:25px;font-weight:700}
-section{padding:40px 6%}
-h2{color:#7c3aed;font-size:16px;letter-spacing:1px;margin-bottom:18px}
-.skills{display:flex;gap:10px;flex-wrap:wrap}
-.skill{background:#f3e8ff;color:#4c1d95;padding:9px 16px;border-radius:20px;font-weight:700;font-size:14px}
-.exp{background:#0f172a;color:#fff;padding:26px;border-radius:16px}
-.exp h3{font-size:20px}
-.exp p{color:#cbd5e1;margin-top:8px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:22px;margin-bottom:18px}
-.card h3{font-size:19px}
-.card .tag{color:#64748b;font-size:14px;margin:6px 0}
-.card p{color:#475569;font-size:15px}
-.card a{display:inline-block;background:#7c3aed;color:#fff;padding:9px 18px;border-radius:20px;font-weight:700;font-size:13px;margin:12px 8px 0 0}
+.logo span{color:#2563eb}
+.nav-links{display:flex;gap:26px;font-weight:600;color:#475569;align-items:center}
+.nav-links a:hover{color:#2563eb}
+.hire{background:#2563eb;color:#fff!important;padding:10px 18px;border-radius:20px;box-shadow:0 4px 14px rgba(37,99,235,.3)}
+.hero{padding:48px 6% 38px;background:linear-gradient(135deg,#eff6ff 0%,#fff 55%,#dbeafe 100%);position:relative;overflow:hidden}
+.hero small{color:#2563eb;font-weight:700;font-size:17px}
+.hero h1{font-size:48px;line-height:1.1;margin:10px 0;white-space:nowrap}
+.hero h1 span{color:#2563eb}
+.hero p{color:#475569;font-size:16px;margin:6px 0;max-width:760px;line-height:1.6}
+.badge{display:inline-block;background:#dcfce7;color:#15803d;font-weight:700;padding:8px 16px;border-radius:20px;margin:16px 0;font-size:13px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn1{background:#2563eb;color:#fff;padding:12px 22px;border-radius:25px;font-weight:700;box-shadow:0 4px 14px rgba(37,99,235,.3);transition:.3s}
+.btn1:hover{transform:translateY(-2px)}
+.btn2{border:2px solid #0f172a;padding:11px 22px;border-radius:25px;font-weight:700;background:#fff}
+section{padding:32px 6%}
+h2{color:#2563eb;font-size:15px;letter-spacing:1px;margin-bottom:16px}
+h2 span{color:#0f172a}
+/* SKILLS - 2 SUBSECTIONS */
+.skills-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.skills-box{background:#eff6ff;border:1px solid #dbeafe;border-radius:16px;padding:20px}
+.skills-box.soft{background:#0f172a;border-color:#0f172a}
+.skills-box h3{font-size:18px;margin-bottom:14px}
+.skills-box.soft h3{color:#fff}
+.skills{display:flex;gap:8px;flex-wrap:wrap}
+.skill{background:#fff;color:#1e40af;padding:8px 14px;border-radius:20px;font-weight:700;font-size:13px;border:1px solid #bfdbfe;box-shadow:0 2px 6px rgba(37,99,235,.08)}
+.skill.soft{background:#1e293b;color:#dbeafe;border-color:#334155}
+.exp{background:#0f172a;color:#fff;padding:22px;border-radius:16px}
+.exp h3{font-size:19px}
+.exp p{color:#cbd5e1;margin-top:6px;font-size:15px}
+.card{border:1px solid #dbeafe;border-radius:16px;padding:20px;margin-bottom:14px;background:#fff;box-shadow:0 2px 10px rgba(37,99,235,.05);transition:.3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(37,99,235,.12)}
+.card h3{font-size:18px}
+.card .tag{color:#2563eb;font-size:13px;font-weight:700;margin:5px 0}
+.card p{color:#475569;font-size:14.5px;line-height:1.5}
+.card a{display:inline-block;background:#2563eb;color:#fff;padding:9px 16px;border-radius:20px;font-weight:700;font-size:13px;margin:10px 8px 0 0}
 .card a.outline{background:#fff;color:#0f172a;border:1px solid #cbd5e1}
-footer{background:#0f172a;color:#fff;padding:50px 6%}
-footer h2{color:#fff;font-size:24px}
-footer p{color:#cbd5e1;margin:10px 0}
-.fbtns{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
-.fbtn1{background:#fff;color:#0f172a;padding:12px 22px;border-radius:20px;font-weight:700}
-.fbtn2{border:1px solid #fff;padding:12px 22px;border-radius:20px;font-weight:700}
+footer{background:#0f172a;color:#fff;padding:40px 6%}
+footer h2{color:#fff;font-size:22px}
+footer p{color:#cbd5e1;margin:8px 0;font-size:15px}
+.fbtns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.fbtn1{background:#fff;color:#0f172a;padding:11px 20px;border-radius:20px;font-weight:700}
+.fbtn2{border:1px solid #fff;padding:11px 20px;border-radius:20px;font-weight:700}
 .small{color:#94a3b8;font-size:13px}
-@media(max-width:600px){.hero h1{font-size:36px}.nav-links{display:none}}
+/* CUTE DOODLES + ANIMATION */
+.doodle{position:absolute;font-size:26px;opacity:.7;animation:float 3.5s ease-in-out infinite;pointer-events:none}
+.d1{top:18px;right:8%}.d2{top:110px;right:22%;animation-delay:.6s;font-size:22px}.d3{bottom:18px;right:12%;animation-delay:1.1s}.d4{top:20px;right:38%;animation-delay:.3s;font-size:20px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.hero>*{animation:fadeUp .6s ease both}
+@media(max-width:700px){.hero h1{font-size:30px;white-space:normal}.nav-links{display:none}.skills-wrap{grid-template-columns:1fr}.doodle{display:none}}
 </style>
 </head>
 <body>
@@ -62,11 +78,13 @@ footer p{color:#cbd5e1;margin:10px 0}
 </nav>
 
 <div class="hero" id="about">
+  <span class="doodle d1">☁️</span><span class="doodle d2">⚙️</span><span class="doodle d3">🤖</span><span class="doodle d4">✨</span>
   <small>Hi, I'm</small>
-  <h1>Keerthipati<br><span>Sreehitha</span></h1>
+  <h1>Keerthipati <span>Sreehitha</span></h1>
   <p><b>B.Tech CSE - Data Science | KITS, Guntur</b></p>
-  <p><b style="color:#7c3aed">Cloud | DevOps | AI Enthusiast</b></p>
+  <p><b style="color:#2563eb">Cloud | DevOps | AI Enthusiast</b></p>
   <p>I build automated pipelines, AI tools & web apps that solve real problems.</p>
+  <p>Data Science student at KITS with interests in Python, Data Analytics, AWS, Cloud Computing, and DevOps. Completed a six-month Software Engineer Internship at LazyIntern Innovations Pvt. Ltd. Passionate about building practical solutions and continuously developing technical skills through hands-on projects.</p>
   <div class="badge">● OPEN TO WORK | Guntur, AP</div>
   <div class="btns">
     <a class="btn1" href="#projects">View Projects →</a>
@@ -75,44 +93,61 @@ footer p{color:#cbd5e1;margin:10px 0}
 </div>
 
 <section id="skills">
-  <h2>SKILLS</h2>
-  <div class="skills">
-    <span class="skill">Python</span><span class="skill">AWS</span>
-    <span class="skill">CI/CD</span><span class="skill">DevOps</span>
-    <span class="skill">AI Tools</span><span class="skill">Testing & Automation</span>
-    <span class="skill">Git & GitHub</span><span class="skill">Web Development</span>
+  <h2>SKILLS <span>- What I Do Best</span></h2>
+  <div class="skills-wrap">
+    <div class="skills-box">
+      <h3>💻 Technical Skills</h3>
+      <div class="skills">
+        <span class="skill">Python</span><span class="skill">AWS</span>
+        <span class="skill">CI/CD</span><span class="skill">DevOps</span>
+        <span class="skill">AI Tools</span><span class="skill">Testing & Automation</span>
+        <span class="skill">Git & GitHub</span><span class="skill">Web Development</span>
+        <span class="skill">DSA</span><span class="skill">OOP</span>
+        <span class="skill">DBMS</span><span class="skill">Operating Systems</span>
+        <span class="skill">Computer Networks</span>
+      </div>
+    </div>
+    <div class="skills-box soft">
+      <h3>🌟 Soft Skills</h3>
+      <div class="skills">
+        <span class="skill soft">Communication</span>
+        <span class="skill soft">Problem Solving</span>
+        <span class="skill soft">Adaptability</span>
+        <span class="skill soft">Time Management</span>
+        <span class="skill soft">Teamwork</span>
+        <span class="skill soft">Leadership</span>
+        <span class="skill soft">Active Listening</span>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="experience">
   <h2>EXPERIENCE</h2>
   <div class="exp">
-    <h3>Software Engineer Intern @ lazyIntern</h3>
+    <h3>Software Engineer Intern @ LazyIntern Innovations Pvt. Ltd.</h3>
     <p>Feb 2026 - Aug 2026 | Remote | Testing & Automation</p>
-    <p style="color:#c4b5fd">Building reliable automated workflows</p>
+    <p style="color:#93c5fd">Building reliable automated workflows</p>
   </div>
 </section>
 
 <section id="projects">
   <h2>PROJECTS</h2>
-
   <div class="card">
-    <h3>01. CI/CD Pipeline Project</h3>
+    <h3>01. CI/CD Pipeline Project ☁️</h3>
     <div class="tag">DevOps | Cloud | Present Project</div>
     <p>Automated build, test & deploy pipeline with CI/CD, Testing & Automation.</p>
     <a href="https://github.com/Sreehitha24" target="_blank">View on GitHub →</a>
   </div>
-
   <div class="card">
-    <h3>02. RiskShield - AI Payment Risk Detection</h3>
+    <h3>02. RiskShield - AI Payment Risk Detection 🛡️</h3>
     <div class="tag">AI | FinTech | Razorpay AI Buildathon</div>
     <p>AI-powered payment risk monitoring, fraud analytics, live risk monitor, alerts & case management.</p>
     <a href="https://lnkd.in/d8UYMuzQ" target="_blank">Live Demo →</a>
     <a class="outline" href="https://lnkd.in/dSinyumD" target="_blank">GitHub</a>
   </div>
-
   <div class="card">
-    <h3>03. PlacementHub - Placement Preparation Platform</h3>
+    <h3>03. PlacementHub - Placement Preparation Platform 🎓</h3>
     <div class="tag">Web Development | Education</div>
     <p>All-in-one placement prep: Roadmaps, DSA, Aptitude, Mock Tests, Job Updates & Career Guidance.</p>
     <a href="https://lnkd.in/dAhd5Cye" target="_blank">Live Demo →</a>
