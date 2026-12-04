@@ -1,0 +1,13 @@
+name: CI Check
+on:
+  push:
+    branches: [ main ]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check if website file exists
+        run: |
+          ls -lh index.html
+          echo "Website OK - Ready to Deploy!"
