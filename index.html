@@ -1,57 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Sreehitha | DevOps Portfolio</title>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthipati Sreehitha | Cloud | DevOps | AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
-body { background: linear-gradient(135deg, #ff6b9d, #a855f7, #6366f1); min-height: 100vh; padding: 30px 15px; color: white; }
-.container { max-width: 650px; margin: auto; text-align: center; }
-.profile { width: 120px; height: 120px; background: white; border-radius: 50%; margin: auto; display: flex; align-items: center; justify-content: center; font-size: 60px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); border: 4px solid white; }
-h1 { font-size: 42px; margin-top: 15px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
-.subtitle { background: rgba(255,255,255,0.25); display: inline-block; padding: 8px 20px; border-radius: 30px; margin-top: 10px; font-weight: 600; backdrop-filter: blur(10px); }
-.card { background: rgba(255,255,255,0.95); color: #333; border-radius: 20px; padding: 25px; margin-top: 20px; text-align: left; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
-.card h2 { color: #a855f7; margin-bottom: 10px; font-size: 22px; }
-.card p { line-height: 1.6; color: #555; }
-.badge { display: inline-block; background: #f3e8ff; color: #7c3aed; padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: 700; margin: 4px 4px 0 0; }
-.btn { display: block; background: linear-gradient(90deg, #ff6b9d, #a855f7); color: white; text-decoration: none; text-align: center; padding: 14px; border-radius: 15px; font-weight: 700; margin-top: 15px; font-size: 16px; }
-.footer { margin-top: 20px; opacity: 0.9; font-size: 14px; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+body{background:#fff;color:#0f172a}
+a{text-decoration:none;color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;position:sticky;top:0;background:#fff;border-bottom:1px solid #e2e8f0;z-index:10}
+.logo{font-size:22px;font-weight:800}
+.logo span{color:#7c3aed}
+.nav-links{display:flex;gap:28px;font-weight:600;color:#475569}
+.nav-links a:hover{color:#7c3aed}
+.hire{background:#7c3aed;color:#fff!important;padding:10px 18px;border-radius:20px}
+.hero{padding:70px 6%;background:#f8fafc}
+.hero small{color:#7c3aed;font-weight:700;font-size:18px}
+.hero h1{font-size:54px;line-height:1.1;margin:12px 0}
+.hero h1 span{color:#7c3aed}
+.hero p{color:#475569;font-size:17px;margin:6px 0;max-width:700px}
+.badge{display:inline-block;background:#dcfce7;color:#15803d;font-weight:700;padding:8px 16px;border-radius:20px;margin:18px 0;font-size:13px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
+.btn1{background:#7c3aed;color:#fff;padding:13px 24px;border-radius:25px;font-weight:700}
+.btn2{border:2px solid #0f172a;padding:12px 24px;border-radius:25px;font-weight:700}
+section{padding:40px 6%}
+h2{color:#7c3aed;font-size:16px;letter-spacing:1px;margin-bottom:18px}
+.skills{display:flex;gap:10px;flex-wrap:wrap}
+.skill{background:#f3e8ff;color:#4c1d95;padding:9px 16px;border-radius:20px;font-weight:700;font-size:14px}
+.exp{background:#0f172a;color:#fff;padding:26px;border-radius:16px}
+.exp h3{font-size:20px}
+.exp p{color:#cbd5e1;margin-top:8px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:22px;margin-bottom:18px}
+.card h3{font-size:19px}
+.card .tag{color:#64748b;font-size:14px;margin:6px 0}
+.card p{color:#475569;font-size:15px}
+.card a{display:inline-block;background:#7c3aed;color:#fff;padding:9px 18px;border-radius:20px;font-weight:700;font-size:13px;margin:12px 8px 0 0}
+.card a.outline{background:#fff;color:#0f172a;border:1px solid #cbd5e1}
+footer{background:#0f172a;color:#fff;padding:50px 6%}
+footer h2{color:#fff;font-size:24px}
+footer p{color:#cbd5e1;margin:10px 0}
+.fbtns{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.fbtn1{background:#fff;color:#0f172a;padding:12px 22px;border-radius:20px;font-weight:700}
+.fbtn2{border:1px solid #fff;padding:12px 22px;border-radius:20px;font-weight:700}
+.small{color:#94a3b8;font-size:13px}
+@media(max-width:600px){.hero h1{font-size:36px}.nav-links{display:none}}
 </style>
 </head>
 <body>
-<div class="container">
 
-<div class="profile">👩‍💻</div>
-<h1>Sreehitha</h1>
-<p style="opacity:0.9; margin-top:5px;">Hi! I Am Sreehitha 👋</p>
-<div class="subtitle">✨ B.Tech Student | Aspiring DevOps Engineer ✨</div>
+<nav>
+  <div class="logo">SREEHITHA<span>.</span></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a class="hire" href="#contact">Hire Me</a>
+  </div>
+</nav>
 
-<div class="card">
-<h2>💖 About Me</h2>
-<p>Hello! I'm from Guntur, Andhra Pradesh. I love building websites and learning how real companies deploy software automatically using DevOps.</p>
-<div style="margin-top:10px;">
-<span class="badge">HTML</span>
-<span class="badge">CSS</span>
-<span class="badge">GitHub</span>
-<span class="badge">CI/CD</span>
-<span class="badge">Netlify</span>
-</div>
-</div>
-
-<div class="card">
-<h2>🚀 My Project - CI/CD Pipeline</h2>
-<p>I built this website and automated its deployment. Whenever I push code, GitHub Actions tests it and Netlify makes it LIVE automatically!</p>
-<p style="margin-top:10px;"><b>Flow:</b> VS Code → GitHub → GitHub Actions → Netlify → Live Website 🌐</p>
-<a class="btn" href="https://github.com/Sreehitha24/devops-ci-cd-pipeline" target="_blank">⭐ View My Code on GitHub</a>
-</div>
-
-<div class="card">
-<h2>📩 Let's Connect</h2>
-<p>📍 Guntur, Andhra Pradesh<br>💻 GitHub: Sreehitha24<br>🌐 Website: You're seeing it right now!</p>
+<div class="hero" id="about">
+  <small>Hi, I'm</small>
+  <h1>Keerthipati<br><span>Sreehitha</span></h1>
+  <p><b>B.Tech CSE - Data Science | KITS, Guntur</b></p>
+  <p><b style="color:#7c3aed">Cloud | DevOps | AI Enthusiast</b></p>
+  <p>I build automated pipelines, AI tools & web apps that solve real problems.</p>
+  <div class="badge">● OPEN TO WORK | Guntur, AP</div>
+  <div class="btns">
+    <a class="btn1" href="#projects">View Projects →</a>
+    <a class="btn2" href="#contact">Let's Connect</a>
+  </div>
 </div>
 
-<p class="footer">Made with ❤️ by Sreehitha | Deployed via CI/CD</p>
+<section id="skills">
+  <h2>SKILLS</h2>
+  <div class="skills">
+    <span class="skill">Python</span><span class="skill">AWS</span>
+    <span class="skill">CI/CD</span><span class="skill">DevOps</span>
+    <span class="skill">AI Tools</span><span class="skill">Testing & Automation</span>
+    <span class="skill">Git & GitHub</span><span class="skill">Web Development</span>
+  </div>
+</section>
 
-</div>
+<section id="experience">
+  <h2>EXPERIENCE</h2>
+  <div class="exp">
+    <h3>Software Engineer Intern @ lazyIntern</h3>
+    <p>Feb 2026 - Aug 2026 | Remote | Testing & Automation</p>
+    <p style="color:#c4b5fd">Building reliable automated workflows</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>PROJECTS</h2>
+
+  <div class="card">
+    <h3>01. CI/CD Pipeline Project</h3>
+    <div class="tag">DevOps | Cloud | Present Project</div>
+    <p>Automated build, test & deploy pipeline with CI/CD, Testing & Automation.</p>
+    <a href="https://github.com/Sreehitha24" target="_blank">View on GitHub →</a>
+  </div>
+
+  <div class="card">
+    <h3>02. RiskShield - AI Payment Risk Detection</h3>
+    <div class="tag">AI | FinTech | Razorpay AI Buildathon</div>
+    <p>AI-powered payment risk monitoring, fraud analytics, live risk monitor, alerts & case management.</p>
+    <a href="https://lnkd.in/d8UYMuzQ" target="_blank">Live Demo →</a>
+    <a class="outline" href="https://lnkd.in/dSinyumD" target="_blank">GitHub</a>
+  </div>
+
+  <div class="card">
+    <h3>03. PlacementHub - Placement Preparation Platform</h3>
+    <div class="tag">Web Development | Education</div>
+    <p>All-in-one placement prep: Roadmaps, DSA, Aptitude, Mock Tests, Job Updates & Career Guidance.</p>
+    <a href="https://lnkd.in/dAhd5Cye" target="_blank">Live Demo →</a>
+    <a class="outline" href="https://lnkd.in/dUvuE6Um" target="_blank">GitHub</a>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>LET'S CONNECT</h2>
+  <p>Open to Cloud / DevOps / AI Roles - Internships & Fresher Opportunities</p>
+  <div class="fbtns">
+    <a class="fbtn1" href="mailto:sreehithak625@gmail.com">Email Me</a>
+    <a class="fbtn2" href="https://www.linkedin.com/in/keerthipati-sreehitha/" target="_blank">LinkedIn Profile</a>
+    <a class="fbtn2" href="https://github.com/Sreehitha24" target="_blank">GitHub Profile</a>
+  </div>
+  <p class="small">sreehithak625@gmail.com | linkedin.com/in/keerthipati-sreehitha | github.com/Sreehitha24</p>
+  <p class="small">Designed for Keerthipati Sreehitha | 2026</p>
+</footer>
+
 </body>
 </html>
